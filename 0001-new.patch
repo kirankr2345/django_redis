@@ -1,0 +1,908 @@
+From f50fdeed95ea6dc5328ebd9857329b649aa093ad Mon Sep 17 00:00:00 2001
+From: Kiran <kiran@example.com>
+Date: Wed, 2 Dec 2026 15:58:09 +0530
+Subject: [PATCH] new
+
+---
+ core/__init__.py                              |   0
+ core/__pycache__/__init__.cpython-310.pyc     | Bin 0 -> 132 bytes
+ core/__pycache__/settings.cpython-310.pyc     | Bin 0 -> 2404 bytes
+ core/__pycache__/urls.cpython-310.pyc         | Bin 0 -> 1055 bytes
+ core/__pycache__/wsgi.cpython-310.pyc         | Bin 0 -> 529 bytes
+ core/asgi.py                                  |  16 +++
+ core/settings.py                              | 136 ++++++++++++++++++
+ core/urls.py                                  |  29 ++++
+ core/wsgi.py                                  |  16 +++
+ db.sqlite3                                    | Bin 0 -> 139264 bytes
+ manage.py                                     |  22 +++
+ products/__init__.py                          |   0
+ products/__pycache__/__init__.cpython-310.pyc | Bin 0 -> 133 bytes
+ products/__pycache__/admin.cpython-310.pyc    | Bin 0 -> 250 bytes
+ products/__pycache__/apps.cpython-310.pyc     | Bin 0 -> 419 bytes
+ products/__pycache__/models.cpython-310.pyc   | Bin 0 -> 589 bytes
+ .../__pycache__/serializer.cpython-310.pyc    | Bin 0 -> 603 bytes
+ products/__pycache__/tests.cpython-310.pyc    | Bin 0 -> 2147 bytes
+ products/__pycache__/urls.cpython-310.pyc     | Bin 0 -> 278 bytes
+ products/__pycache__/views.cpython-310.pyc    | Bin 0 -> 1008 bytes
+ products/admin.py                             |   6 +
+ products/apps.py                              |   6 +
+ products/migrations/0001_initial.py           |  22 +++
+ products/migrations/__init__.py               |   0
+ .../__pycache__/0001_initial.cpython-310.pyc  | Bin 0 -> 720 bytes
+ .../__pycache__/__init__.cpython-310.pyc      | Bin 0 -> 144 bytes
+ products/models.py                            |  11 ++
+ products/serializer.py                        |   8 ++
+ products/tests.py                             |  51 +++++++
+ products/urls.py                              |   9 ++
+ products/views.py                             |  39 +++++
+ 31 files changed, 371 insertions(+)
+ create mode 100644 core/__init__.py
+ create mode 100644 core/__pycache__/__init__.cpython-310.pyc
+ create mode 100644 core/__pycache__/settings.cpython-310.pyc
+ create mode 100644 core/__pycache__/urls.cpython-310.pyc
+ create mode 100644 core/__pycache__/wsgi.cpython-310.pyc
+ create mode 100644 core/asgi.py
+ create mode 100644 core/settings.py
+ create mode 100644 core/urls.py
+ create mode 100644 core/wsgi.py
+ create mode 100644 db.sqlite3
+ create mode 100755 manage.py
+ create mode 100644 products/__init__.py
+ create mode 100644 products/__pycache__/__init__.cpython-310.pyc
+ create mode 100644 products/__pycache__/admin.cpython-310.pyc
+ create mode 100644 products/__pycache__/apps.cpython-310.pyc
+ create mode 100644 products/__pycache__/models.cpython-310.pyc
+ create mode 100644 products/__pycache__/serializer.cpython-310.pyc
+ create mode 100644 products/__pycache__/tests.cpython-310.pyc
+ create mode 100644 products/__pycache__/urls.cpython-310.pyc
+ create mode 100644 products/__pycache__/views.cpython-310.pyc
+ create mode 100644 products/admin.py
+ create mode 100644 products/apps.py
+ create mode 100644 products/migrations/0001_initial.py
+ create mode 100644 products/migrations/__init__.py
+ create mode 100644 products/migrations/__pycache__/0001_initial.cpython-310.pyc
+ create mode 100644 products/migrations/__pycache__/__init__.cpython-310.pyc
+ create mode 100644 products/models.py
+ create mode 100644 products/serializer.py
+ create mode 100644 products/tests.py
+ create mode 100644 products/urls.py
+ create mode 100644 products/views.py
+
+diff --git a/core/__init__.py b/core/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/core/__pycache__/__init__.cpython-310.pyc b/core/__pycache__/__init__.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..60f16ffe795683a642d5f618695fd3166d4378b1
+GIT binary patch
+literal 132
+zcmd1j<>g`kg0~O&vqAJ@5P=LBfgA@QE@lA|DGb33nv8xc8Hzx{2;!Hzenx(7s(w;_
+xQDL!uQEEzNv3_!XQ7VLpkI&4@EQycTE2zB1VUwGmQks)$2Qr|T2}rOo0086I8@>Pl
+
+literal 0
+HcmV?d00001
+
+diff --git a/core/__pycache__/settings.cpython-310.pyc b/core/__pycache__/settings.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..7678b86b5f97f8e1a7b3e2243f6d7ee28640195a
+GIT binary patch
+literal 2404
+zcmb7G+fv&`7?xyV8wUb`9B9&mdXX}wMGhh7Y0?N;fG5UgkQ`FoXk_i$Ea+ggYY4jS
+zYviKMU0<PZ(!K3f`vAS@v`v4>23(VwrjoUX|GeM+|E{Cy>5>4?&%eza;AuhlC7p~u
+zd6+zhkNyM=5^Mp9Nb<!%vL#W#63%@melPzZ>`&}Z*m;z*3rMz$UBRC03TWc3XqTYR
+zLw^Ys>?s5sB%_p9dMgqUU3w#TMSB`e*_Y8Yx{UK^=9YkF-$+EXXMl1A&7pa86(p~{
+z$pLK^T}L-yb{#Eb?MGRAlZai}zJhMqbLeAx9wN93-!=4!eI0#j-$0+4LRoQ_L_sK3
+z_ua4?DHJnC!Y)-hQLK1TjFny-?PHIrrP2ltaqKdTl=g|Th%$v`7X>6#D05>rlw4H$
+z6ig^Xi}%&L>dIqKUk8gpYLSFsJa8F_LIr+okAOSk<FCLwF6}YaqfaUo6nRt~I5`c$
+zi-HOcD`2t0q8{;R<uu&Nz&zW-N~iDpicct0qR#np+z^2yOk(B8_4}CqA73%<j5zug
+zwp%ERT;6usUa~fXfrJ!${TMGlx^w$!`DuIU$PJcO*-^QJp5MQF|6Y9JJX&>^Z}$%o
+zK52hJ4x%VrUOHHco!3^mm|Pv0QN1W+F=?wAs>%E~wGSR|jS*8795Qy&!!)@u#-x~1
+zfcYXL0EXKIjho{d3^v9~w}bK`0FU|}qx^D=DRVlp8{p$8J}4KG<)L0c5c2V{8)G#?
+zfUpzQOre0m))_CkH|}N_m^z|w4rn7<<%>=r2ZAV6^{o33Q5ttt9h#Q}ACHJW9E-&T
+zSV!Z~U=D~9FH6x8#qmX)f;g(YH2`)*>%n^#;S=v*-}MflPSjWHDXh(2S`TzYZ!#@E
+zwIBO5sSHgp9Q1ssK(!6JI7FufqE@qFw1#ZT=d!GL%^cW44<d?UTFxa)<7O^OsWCo;
+z@?goAL)o*8OhI~&d<tH&IwpJu%zG40d1aXw)-?Tv(Wr8{TH7&sQQO{jvQeSAZPl6$
+zGr5*wa7?>Ib$dNPE!z@aK)B=feRh_;sC^CzJ@g5~t4Rrn!*N;Sd84sWYZzQ^Xj?||
+z$sk}S#)weWbG<#R?xbTq9VQDI9S)(DyARbn@UA?0u=?<EWra`a^_tPJ9KEiYX7c&J
+z&G-b;My(EF)3aGQ7pE5mFV>s7maZwDglRklO|m(LT9$`Bmr^J(<iI&aP_|sPMRBaL
+z^kC>SY?6TZZdzV12NF@7Jo`{fTO=ewKd9rd%l6Lozxh!8LD_8&V>~zT{6h^i`T>rK
+zchSNG4ww6s=USGY6yQ36@~fO~lL|W-L<sv-T_as6&uE=sA2rGgyx=%+Q8*4S^x!!5
+zNjsJ@xE&`w!csb%T#<i-dA<i{RLFR7O*4%&&3MT)^c}-;UKro<iK?;I+Thb#z24k4
+zs?KK9v`l`v)-Wv~0ReK;<fW}zwOTiJwH<>`?KGQ~)7q))&Bi*Pw2ZCox@H+BpWQV#
+zYN>p^HrR4LS=B5pb!+mxuIZc5FK8`m)7ge3+HLMsotIj@20~4!g6X=}*l1}RhNCyD
+z1{khw8IIkA)Gf9k@Y>3w2G6G>%Z3$LkW_ja1)r-L>sqUBIbgZztk;Zs^+zFIOtUR*
+z{#dN+MFFm~qxg_kviz>3#WiS7?@_gP!i!%6)_os8gTDm=eFcpyOij(^<bs@&rQ$^K
+zl3bExNtDE*B)yaWl;6oSQb7{)qWrh~PAaAxIpzEXoH^*_k?(hTUIt}&^TmmO04!oL
+Aq5uE@
+
+literal 0
+HcmV?d00001
+
+diff --git a/core/__pycache__/urls.cpython-310.pyc b/core/__pycache__/urls.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..20878b741ea3942b3b2d112835402e9f1df9ff2b
+GIT binary patch
+literal 1055
+zcmb7D&x;c=6waj6X?M2OJ&DJFhjyS&aKTGaQN+as@!$`TUb^WdZKpe#j7h5Qdfc;r
+zi2u@DJ$cxFz{BE8W(q|RG|=!SeeZkU_vJ+mhcSY6eSQ1<TL+;Z?qh#-;o~X%%m>&w
+znjs!=Tm%x&aNy!j(UIXS^l?~pWi*R?+-+jnoAm-DA|466>2D6MFvLC4<Nd4P3a{`i
+z<_B+460@%uq4@oqS0q#AGGA>qv$-nCQfWBRf>c^<L}t@Cezz9nY^#fkSu1pD&Pb6P
+zOSIZrVF*ANVioz6i_az{Cr~e4eO>~TY(T3*Fe8W&Vj2@zYilbrrIf48q<q85mD;t-
+zl%%4h57T36Rh4Ikx?~FN4UJ!XVG^*+G(Opundj@<de8?cdB!<mCCO!_w4D;N)JhV0
+zF=tiP9yT<6{&Ab{6gUBU3ZWFluE(R%q}8=nQcOt6q<B1X@hFL(7tEOZ3lPTlQ2)k4
+z*|pG)Na`8y=)451|6$|uQ)cE4WSsoL=(Nm=EzippnBe<4Y3_P={+xPa2vC9Rak*lg
+zkY#J-w6UwXj?@{xBiZIoyea?8c2TGm1p{}TM()7lj*=w)3Db>|pzbm*^AdunX$(>5
+zyic$WA*1fK<(H99q?aM9a(X$0dEwj48V~q7Ijnp0IgHbMUf*gJfN-nxg@!pt_1*T+
+z3K$?}MY>?wxhT2O@CH$RxTo6p)$SSAp~<bNL+3?(xHli)ksiYTe*1Ngx`Chzr9T>~
+u1<wt252)E(X<A*>{YMh`7UD?&b><FiAsQSFf<bVE2OS*XAPVqJ|K>NwA3>V{
+
+literal 0
+HcmV?d00001
+
+diff --git a/core/__pycache__/wsgi.cpython-310.pyc b/core/__pycache__/wsgi.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..fe3064e73a7a966dcdbdc356be07421d6ed96a12
+GIT binary patch
+literal 529
+zcmYjOO>Yx15cN7~Qx*a}pq?#piUezf#08-Wq?RZZq=ytC<+5?tlZ}Jdv)FF>aYOu(
+z_Q?O?<P#Dn4*UU5*olxblE)s;%zMvc?DumL?a$9gpTA~={7S*Lbz|@*F84e-Nv1?*
+zlIm=l#l53x)0uWM0@<>AyCb`D=Z?mx^Nmb*C7qDL?#++<(_}be6`HxK*&J;=T41fk
+zB~-r1^O0w8)uIE(`~ujfT4*iKH8A0rU=7L(4bL>JK(m#wYMnBo0m)`F(Y9Ju!Yeeh
+zS;Tu6DVju~Ok``;35F(uE63(a!&Bw}@`d-Ud&RlL$`x`cOpX6FRoHMa{AKZiFYwYM
+zm(XgwZoqhc>1xIE-*FaXJjlZ18hn}V$}Jh;;OOM-cz9Y)j?d0U<Kd+IaC-Fd{qapd
+zJ-u+?y)v~M^g^#JBY#;2iZ1MLR21u?glTDH2|X|?WzmE@HcFU_3+==GExPZ-rY~H(
+tzfYp%2KYJJFOFM~%JGD^aS60&ufyK!%}5X9hZC2YyJYX)1NxBW^dCwIqQ3wD
+
+literal 0
+HcmV?d00001
+
+diff --git a/core/asgi.py b/core/asgi.py
+new file mode 100644
+index 0000000..e36e2c8
+--- /dev/null
++++ b/core/asgi.py
+@@ -0,0 +1,16 @@
++"""
++ASGI config for core project.
++
++It exposes the ASGI callable as a module-level variable named ``application``.
++
++For more information on this file, see
++https://docs.djangoproject.com/en/5.2/howto/deployment/asgi/
++"""
++
++import os
++
++from django.core.asgi import get_asgi_application
++
++os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'core.settings')
++
++application = get_asgi_application()
+diff --git a/core/settings.py b/core/settings.py
+new file mode 100644
+index 0000000..f8a9fc8
+--- /dev/null
++++ b/core/settings.py
+@@ -0,0 +1,136 @@
++"""
++Django settings for core project.
++
++Generated by 'django-admin startproject' using Django 5.2.19.
++
++For more information on this file, see
++https://docs.djangoproject.com/en/5.2/topics/settings/
++
++For the full list of settings and their values, see
++https://docs.djangoproject.com/en/5.2/ref/settings/
++"""
++
++from pathlib import Path
++
++# Build paths inside the project like this: BASE_DIR / 'subdir'.
++BASE_DIR = Path(__file__).resolve().parent.parent
++
++
++# Quick-start development settings - unsuitable for production
++# See https://docs.djangoproject.com/en/5.2/howto/deployment/checklist/
++
++# SECURITY WARNING: keep the secret key used in production secret!
++SECRET_KEY = 'django-insecure-80%=)=b*vam*3tv)fd@5254ry_83a-%uqdeyb&ikoon-*k*r_x'
++
++# SECURITY WARNING: don't run with debug turned on in production!
++DEBUG = True
++
++ALLOWED_HOSTS = []
++
++
++# Application definition
++
++INSTALLED_APPS = [
++    'django.contrib.admin',
++    'django.contrib.auth',
++    'django.contrib.contenttypes',
++    'django.contrib.sessions',
++    'django.contrib.messages',
++    'django.contrib.staticfiles',
++    'products',
++    'rest_framework',
++]
++
++MIDDLEWARE = [
++    'django.middleware.security.SecurityMiddleware',
++    'django.contrib.sessions.middleware.SessionMiddleware',
++    'django.middleware.common.CommonMiddleware',
++    'django.middleware.csrf.CsrfViewMiddleware',
++    'django.contrib.auth.middleware.AuthenticationMiddleware',
++    'django.contrib.messages.middleware.MessageMiddleware',
++    'django.middleware.clickjacking.XFrameOptionsMiddleware',
++]
++
++ROOT_URLCONF = 'core.urls'
++
++TEMPLATES = [
++    {
++        'BACKEND': 'django.template.backends.django.DjangoTemplates',
++        'DIRS': [],
++        'APP_DIRS': True,
++        'OPTIONS': {
++            'context_processors': [
++                'django.template.context_processors.request',
++                'django.contrib.auth.context_processors.auth',
++                'django.contrib.messages.context_processors.messages',
++            ],
++        },
++    },
++]
++
++WSGI_APPLICATION = 'core.wsgi.application'
++
++
++# Database
++# https://docs.djangoproject.com/en/5.2/ref/settings/#databases
++
++DATABASES = {
++    'default': {
++        'ENGINE': 'django.db.backends.sqlite3',
++        'NAME': BASE_DIR / 'db.sqlite3',
++    }
++}
++
++CACHES = {
++    "default": {
++        "BACKEND": "django_redis.cache.RedisCache",
++        "LOCATION": "redis://127.0.0.1:6379/1",
++        "OPTIONS": {
++            "CLIENT_CLASS": "django_redis.client.DefaultClient",
++        }
++    }
++}
++
++
++
++
++# Password validation
++# https://docs.djangoproject.com/en/5.2/ref/settings/#auth-password-validators
++
++AUTH_PASSWORD_VALIDATORS = [
++    {
++        'NAME': 'django.contrib.auth.password_validation.UserAttributeSimilarityValidator',
++    },
++    {
++        'NAME': 'django.contrib.auth.password_validation.MinimumLengthValidator',
++    },
++    {
++        'NAME': 'django.contrib.auth.password_validation.CommonPasswordValidator',
++    },
++    {
++        'NAME': 'django.contrib.auth.password_validation.NumericPasswordValidator',
++    },
++]
++
++
++# Internationalization
++# https://docs.djangoproject.com/en/5.2/topics/i18n/
++
++LANGUAGE_CODE = 'en-us'
++
++TIME_ZONE = 'UTC'
++
++USE_I18N = True
++
++USE_TZ = True
++
++
++# Static files (CSS, JavaScript, Images)
++# https://docs.djangoproject.com/en/5.2/howto/static-files/
++
++STATIC_URL = 'static/'
++
++# Default primary key field type
++# https://docs.djangoproject.com/en/5.2/ref/settings/#default-auto-field
++
++DEFAULT_AUTO_FIELD = 'django.db.models.BigAutoField'
+diff --git a/core/urls.py b/core/urls.py
+new file mode 100644
+index 0000000..dba6698
+--- /dev/null
++++ b/core/urls.py
+@@ -0,0 +1,29 @@
++"""
++URL configuration for core project.
++
++The `urlpatterns` list routes URLs to views. For more information please see:
++    https://docs.djangoproject.com/en/5.2/topics/http/urls/
++Examples:
++Function views
++    1. Add an import:  from my_app import views
++    2. Add a URL to urlpatterns:  path('', views.home, name='home')
++Class-based views
++    1. Add an import:  from other_app.views import Home
++    2. Add a URL to urlpatterns:  path('', Home.as_view(), name='home')
++Including another URLconf
++    1. Import the include() function: from django.urls import include, path
++    2. Add a URL to urlpatterns:  path('blog/', include('blog.urls'))
++"""
++from django.contrib import admin
++from django.template.backends import django
++from django.urls import path
++
++from django.urls import path, include
++
++urlpatterns = [
++    path('admin/', admin.site.urls),
++    path(
++        'api/',
++        include('products.urls')
++    ),
++]
+diff --git a/core/wsgi.py b/core/wsgi.py
+new file mode 100644
+index 0000000..050d8bc
+--- /dev/null
++++ b/core/wsgi.py
+@@ -0,0 +1,16 @@
++"""
++WSGI config for core project.
++
++It exposes the WSGI callable as a module-level variable named ``application``.
++
++For more information on this file, see
++https://docs.djangoproject.com/en/5.2/howto/deployment/wsgi/
++"""
++
++import os
++
++from django.core.wsgi import get_wsgi_application
++
++os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'core.settings')
++
++application = get_wsgi_application()
+diff --git a/db.sqlite3 b/db.sqlite3
+new file mode 100644
+index 0000000000000000000000000000000000000000..5686fe4a08ddfe086ecc1c30d5c16a344e210625
+GIT binary patch
+literal 139264
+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
+I0p5H62Tgtqo&W#<
+
+literal 0
+HcmV?d00001
+
+diff --git a/manage.py b/manage.py
+new file mode 100755
+index 0000000..f2a662c
+--- /dev/null
++++ b/manage.py
+@@ -0,0 +1,22 @@
++#!/usr/bin/env python
++"""Django's command-line utility for administrative tasks."""
++import os
++import sys
++
++
++def main():
++    """Run administrative tasks."""
++    os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'core.settings')
++    try:
++        from django.core.management import execute_from_command_line
++    except ImportError as exc:
++        raise ImportError(
++            "Couldn't import Django. Are you sure it's installed and "
++            "available on your PYTHONPATH environment variable? Did you "
++            "forget to activate a virtual environment?"
++        ) from exc
++    execute_from_command_line(sys.argv)
++
++
++if __name__ == '__main__':
++    main()
+diff --git a/products/__init__.py b/products/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/products/__pycache__/__init__.cpython-310.pyc b/products/__pycache__/__init__.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..0ef84fe03d537f0b1660e7aab5078e50b5bfb03b
+GIT binary patch
+literal 133
+zcmd1j<>g`k0<nku*&zBch(HF6K#l_t7qb9~6oz01O-8?!3`HPe1o2BlKO;XkRX-`e
+xsIXYSC^aRsSU)+xC>6?#kI&4@EQycTE2zB1VUwGmQks)$2Qs0U2}rOo005mO8&?1T
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/admin.cpython-310.pyc b/products/__pycache__/admin.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..494f84326c78f881ff6773a70ab8dd55924fd450
+GIT binary patch
+literal 250
+zcmYjLF-`+P476|eju0ilGjdJ#11QQ15E5NPlbo%v;r2FoFGYR>B~M~os_+CVd`ZJd
+z9&1J;kK=SY2F2IU?d!Ad??L>BQL)rXGbIAT76PsifeJEh5zNXUFz)Po$>wA5?Gx1H
+zNz+hcF4q)%cfyOhdXz|qrhllbd_%i+w~g~AcD?wG6dK7@h{SCYI|!S6&v_)g^{Hq1
+y1i4oGOusYt5(B$Ul(*!B$tTxDVYj~&BzNwe?~i$OuQv}ZFNPmdr8I#F-q}AeJw4k1
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/apps.cpython-310.pyc b/products/__pycache__/apps.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..6f39e179b1cf447a2b05a5a61694ec65993b60d4
+GIT binary patch
+literal 419
+zcmYjNy-ve05I)B#3jF~Ibwy%BS&|n(s09hO3W+U?<@VeXNb1y123X+{cnKb<UYXz#
+zm^ddz^rZWIKi_?4ogR()K(_rpetM_((<l2DQZga8X9Nhy3Mg5|7~BE|$ln0DVy`?4
+zFuaGj_eCs-nLC_T)wNzP^VPyv_Ki_8A-7`!1sOx2X_j#evJg3`gzo6hXlxd>?KECa
+z@lmc<I>C8TYE*?yuJYBisr5~+3UpDmqtD`=i-cIqQVHSuLJ+$td^{9l)5v1iIYG6Q
+zO;HO;8e-XsgueFy#^0lbpY!xVmnxlWv$3gBnA>!rjY|KvrLwAQQau|^BmPkKfFOd9
+mMXasOV(tdJuY0ZuytZfmZ|R}|)m(JZefQFz$a=vcjQKA_hh{wh
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/models.cpython-310.pyc b/products/__pycache__/models.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..c2d3b006946198f1785865e06402e61af21280f5
+GIT binary patch
+literal 589
+zcmYjOy-or_5T3n%$N`;=orMVvynrz#7_B5GcGql<n-vcCIM{_mjh(bUh_AFQ6|Z3B
+z3`Yo)%-rlZJKxN=S9dyXAiLc4-h=?y@!{M8I^2=lD+&lGG*lv^tB-&l`ddI>iMjXf
+zXFdim&=2=?5BkDIRgFs9f{*8RA{-E^AQK3gr~G+<0=*xRg_K7~WElQ<S&R|JTgVbj
+zh`i<EXH(;*SnrX#X-d1w-=$WI>3X(jA$yN;ufegLmTT*}sEV@6wOs1FP_`hMC*z!b
+zL~bJrUoZ!nB*sJ@Eb>b6*DC$`3nr!d-}P`-S86z^&B_jq!qN_l+NfjNh#o9ITr8zs
+z8!21N%v(j`vv=HnaIB3<Q6eRek<zuLr1p*GJe6{_$#qjP-0oVVS#BOmrO~ibm)<wB
+z4v-6%rYw}{QsuDcS?Dn4Q{bn!355hw(G{tGK*#;SwQ!y<ru6_P&8+Z=f8L>dM#TCJ
+Sv$^D^+4Pp*&N6Qb7yduiON9mi
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/serializer.cpython-310.pyc b/products/__pycache__/serializer.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..e0cdee7dc750025e571c1809b1e7f9c5e17c46dd
+GIT binary patch
+literal 603
+zcmZutJ5B>J5cO|AgnR@-DY(H>WG{eFI;uoS>9(<!*bz&-EU^<I(uT`$2rgoY3Q^<=
+zRLtx~BvKg3&og7sn>SN+IxPbB`Q4j;!2N~6p$Q0vaNGbu5k(CtX+|kgOmV|Xo^eWU
+zi4rP!BP!7JQEYe?sBl7(XbUwYq5jlqTjZu#YwNbO$whazQmg55ihmA`LokHnE&(*j
+zs3IAI4pcGdz&0%7iUYgwXFH0?ANvs*Hmk`l4#+gmgrXpl0S#aGk7x!Xz07?iWp0d=
+z<0SO4luvo7rSvT+OAv0*Z%esY<)(SDxGEpOqc%RA71}8GPHY>pHT+zq4^^qt`^qj{
+zYPBj{I<2hUx%(9jo?pE{1tF9=gqR2#Q`-f1oCq5sWsGowfa!gk#_M1%06<X=AtvXn
+z&fqv*tKCx0ER6J0*|}x#!H2bU*UZry;T-$T)}{Y-@$q%Dj~m=|Ew@eDw9kG49U_Hs
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/tests.cpython-310.pyc b/products/__pycache__/tests.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..cbba3f942a3e5938990f603c715145a2eb763b1e
+GIT binary patch
+literal 2147
+zcmbtV&2Ah;5bmD;o&7V8F##E5Km-=TnndJ8gaQemNXUd35wVxic)E9Y)-yZn?%o(%
+zYYEA@T6qBu>th~-muPY0<O46T5{9ZC|AAv7#Eklz>gt*5>Z<x`ih4aHaDDuHbK@7E
+zkl%1}{&HY)2ZrneFv4g?a@wI3Wh=9CyJH*K&YaxsxJGs|FZVmXk=-oFE1e3+9`my>
+zuXd_N4zgNa@6;*zim(a`pAZ&uf6wkTSaprGYKO2JX;Ix2oTY*%Dw2v7V+E>UO^I~a
+zyZ;Ty?kHACAC=#6sqV&-gZ$EG5AHwYn`6*?87Ha`+lREY=06Yx8z*R`c`SaNO7(rp
+zw-Vg&{AI!94h*>jz)6QP(y<t2))UgPnavz{I?M%UJ-zS`W9W=baMP0uLQ62vcVWmy
+zSW#p^2gV+=_bmvCgSMIbv)!Y+RM~rE*HR9kty~Blnb4la{C(@`=ahgZ*rQL|yN>cE
+zHb}35&YuPcWMWM#ta3p2=&pM~<2{0;IdJbm%7(!WBJXWMBJutK#)Z|je_dTazd9k)
+zaN-WC6M6t=F*EOU<_u~qoKRL}wSCyxtlHE10hu-q2&=P3&%&=5fmk+Iwf87xJ+5}#
+z8#mjxK5ALo8OAw>REsp>0t4BywUsha15wlgW>-gLUS<0+q*At%IO+2?7<oo@Ri=zb
+zyxWB$y5vR4)ht{&v9Y3Sah63V)5GhKEwJOOH0Mx(v-x|mikG{h$d^%ChoYM`&vXx=
+zU}dW*0&q<G#rgpDmD)=Lj};dl`fMX0u>=;Gr~qg`mJvFyZE#yxV=1{%Uu=%!Ogjv=
+z(XW)MC;{g<i;7{wqpei+bpRhcj<Ye>p&VtY%F-d1Enhp5XI<Siv0$giK}H#BMBS1b
+z+Ji%l#!6Srn-K&<H@c~iDiU0dilOAXDS1*1*{R|g5$}W3v-ei|Mb1~&3$ZCzkg0Md
+zDFi<Yr9vXKN89=~O3{hg(t)w$GQzWA2%{M6A8%t8j5#<hWD;{MZvxEG2KC@>*v_Ax
+zWgS_TN1Z?B-37Wdvwm74I2u8N&QXVk@Lq7V^X>Df+5SJ?{EgR`#ZzAY3KK<uvs6*T
+zU*tFG5n!%$%v_5hU)#WHdtx0k*O|J&TsrlbgUkgkU(j6O=B@MWyRiBncnxgyp=&_z
+zm{x#|&}&LIPV7O*{2pNes~~F)JHu7cgfogcgn5K32v-qaMOZ+18DSBiRlT&{1$I^O
+zI>H+WZz8;funf?0#M>ypgK!PuT?DMT5<UP)Uo%<c`ABVJWsWlyr4s%VDX=##D<|rw
+z3N1<e^hK591Xwf9(Soz{$>mk^!u?iTt`4FIn^qL*Fp6^c=VU0?q6i6Hu88Y+nhz1q
+z&SfM#oCpE1!Aa~G0SRbr(dbrNO&tOm75@>KzHT}Qbi=|l6<r?>Q-xt^=S8w%dW^2J
+zK|JggrsjnU*7OyK7LZYZhg*f%C|7VF?SZd6lV$UAO*1v^$!z^RKXq`sJl?1Hx06^H
+NHBzH+Tjf}={{r9=B^3Yw
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/urls.cpython-310.pyc b/products/__pycache__/urls.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..6e64fe5b86e75d6497c53361a3ed80085fffbe35
+GIT binary patch
+literal 278
+zcmYjLK~BR!477KXw52Wm1eZvt`vHV_076Je9CAUSUbTUw8`dcZuKa=%9J%wFy&_fW
+z7dQakmIIbN_IPY-+<3eP5+Ccy?TggUNd8A6<V2DW1qcXhXs|#8Qlx9u=t3h{q{Qmi
+z<PDzH9E+6F3&^vLTtJQ?Y0GZ0!5x{Ldq=BTcUp0GS=ooDLAx8UIm@#!q?>X%chi-x
+z*(*5->Ah^Rk3K@L<f}--P;~j)S-<3W@B<OI@O5AouCeCY`8zh=QpINGy!~tA*J=A0
+Z`bUkJsO@ny#rpyy7@^V%GgROGpI>>`N5KF9
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/__pycache__/views.cpython-310.pyc b/products/__pycache__/views.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..721b7cd2a0caa863a16839a7d6e92f65c8e68901
+GIT binary patch
+literal 1008
+zcmZ8gO>Yx15cS7?cS|X)ga8TkNG{1AK&S{Lgg{l*A`UC0)n@Iso9<?lu|t(8IkngR
+zhxW){@|9C>oRN?iI}JqjY9?>S_W1dY({64i1V{hZ*7+w+$WI%r4-bQVH1!RgAcEGU
+zp&6wXvzj$L;|}xMYy8Z2*sFsk%tFMz2<oVbv)JLVPMVEugOU$KL?XT-B9`GL&r*>b
+zlg`E+o<KU(1R#e(0wTXG$}@=|I+AMC4wc2>+ry7vD|vB8m&?OLXvL(|IJJEbk0n$^
+zUCktvw&wa^80@2|U38LURFI4bD%cgtxZudcGh6p%K37WHlS;d3H39@a+B-DWM<?il
+zX>vp7?3OP0oC`9cu%nq^mnf6Q%q2Z07~?O--oU>JZpp&a;oK9R@UPjzpZkMo!8IAg
+zbA}ZH5niLLtG%7*z@$Z8=cDCK)okm1p^Lo}Xq&wwDJnI4@;_lwzfkfE3gR`zaC&Du
+zY=zTRBio7YB!HbJhM!7p{1H?`4Yth?+HBbN2eQ=4a6AzroALyfG+asD35=&?ePTk8
+z<B3$-#I8m8xtyA4MbAVy2UA>c67{bYKL|X>YQJCg&e}%y`YnuA4=np$*@En?cK5!c
+z<f=QG!XsR6O}#|tv4lk|qG*Ux7BG)7YQNx56wG!W^sI}QJHTE>c|I%}ndc_S^9CPE
+zZE>3C<4I93XWTiC+nRfUM?#D)wFIm@5lNZL9CS9#V=*X(r)^iAwV=z1R$$+V*}hNP
+z3w50`OR1j%YL%Y=GP!8syo;fG&Q5o;`(V}y0QQlY04d8_xz@ll%(#v?8f#>&u3#CP
+Y==JiBZ|t8#S@BYm@|5DoQo76k0vq=Ht^fc4
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/admin.py b/products/admin.py
+new file mode 100644
+index 0000000..293e2bd
+--- /dev/null
++++ b/products/admin.py
+@@ -0,0 +1,6 @@
++from django.contrib import admin
++from .models import Product
++
++
++
++admin.site.register(Product)
+\ No newline at end of file
+diff --git a/products/apps.py b/products/apps.py
+new file mode 100644
+index 0000000..145a2ac
+--- /dev/null
++++ b/products/apps.py
+@@ -0,0 +1,6 @@
++from django.apps import AppConfig
++
++
++class ProductsConfig(AppConfig):
++    default_auto_field = 'django.db.models.BigAutoField'
++    name = 'products'
+diff --git a/products/migrations/0001_initial.py b/products/migrations/0001_initial.py
+new file mode 100644
+index 0000000..a76d658
+--- /dev/null
++++ b/products/migrations/0001_initial.py
+@@ -0,0 +1,22 @@
++# Generated by Django 5.2.19 on 2026-12-02 09:21
++
++from django.db import migrations, models
++
++
++class Migration(migrations.Migration):
++
++    initial = True
++
++    dependencies = [
++    ]
++
++    operations = [
++        migrations.CreateModel(
++            name='Product',
++            fields=[
++                ('id', models.BigAutoField(auto_created=True, primary_key=True, serialize=False, verbose_name='ID')),
++                ('name', models.CharField(max_length=100)),
++                ('price', models.DecimalField(decimal_places=2, max_digits=10)),
++            ],
++        ),
++    ]
+diff --git a/products/migrations/__init__.py b/products/migrations/__init__.py
+new file mode 100644
+index 0000000..e69de29
+diff --git a/products/migrations/__pycache__/0001_initial.cpython-310.pyc b/products/migrations/__pycache__/0001_initial.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..cccd83fa5a9afabbbc21e6fe4b677d5dca459df7
+GIT binary patch
+literal 720
+zcmYjPy>8nu5GE<vmSj2cP-H9GseqQ)ow@`?+5{;&Bq-3LgBC*8on<=uaY(tSySA$z
+zq_4y^lV71ge~z+?<Om+_Bae6A-LV;sB1ZD`{`mGxFm~_2WAO=`(>5<i0RvvLil@91
+zso?A#0|DL-1|IUI_uWf9@ISJow<BMc2pd(Z&{?aR+Sq>80G1|qSC1tma8BENCWS2J
+zz)}G`^$M2y*jx5p3LGp0;Iw?`L4WJd1q|pcgaE=VClnEiU<fgcwqh;{5018?;OP*K
+ziO|@F*Z-M(vV#x0fpy+mq2S7j_m_!p<80kFGS`^32zI#As><|6-r~lF2DQpc^$l(O
+z1@){kDC?|3>pQ&zqMdLmHTx<{tc!MGd-OcV9kr9~Tz9DxM}RqnEaj@qax{B)P=#tu
+zB6Lhnwm(-`g1Jdz8^|t$ls1x*`nE2S>{!aXbym8pga)csE%CB3;0kNNI#+14OKOJ~
+zT_M-5<Jxm4@mp2Ap%SlL4jW!9GQBtB%RR9@ikcN32KJNbXY{gDzg|riO@)(LqwmZ_
+zBPcV;8;u9^Vak)~box>rn4PXR+I^osZF52@V7{Q`3;skL@i7;_{XfCq&gX_^5W+I6
+ii{=z&T@@Yi?(%`i-g-{4Y;d-3%xmt#yF6oY;{5}P2gK3<
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/migrations/__pycache__/__init__.cpython-310.pyc b/products/migrations/__pycache__/__init__.cpython-310.pyc
+new file mode 100644
+index 0000000000000000000000000000000000000000..323422e60265ff7134c3e63195450f12f90b62fc
+GIT binary patch
+literal 144
+zcmd1j<>g`k0<nku*&zBch(HF6K#l_t7qb9~6oz01O-8?!3`HPe1o6vQKO;XkRX-`e
+zsIXYSC^aRsSU)+xC>6@g%}g&!EXmBzE7p&X&&<m#iI3MSsJz8tlbfGXnv-e=GOU;h
+INU$&f02d)2&Hw-a
+
+literal 0
+HcmV?d00001
+
+diff --git a/products/models.py b/products/models.py
+new file mode 100644
+index 0000000..1eb3a5c
+--- /dev/null
++++ b/products/models.py
+@@ -0,0 +1,11 @@
++from django.db import models
++
++# Create your models here.
++class Product(models.Model):
++    name = models.CharField(max_length=100)
++    price = models.DecimalField(max_digits=10, decimal_places=2)
++    
++    
++    def __str__(self):
++        return self.name
++    
+\ No newline at end of file
+diff --git a/products/serializer.py b/products/serializer.py
+new file mode 100644
+index 0000000..e4af9ff
+--- /dev/null
++++ b/products/serializer.py
+@@ -0,0 +1,8 @@
++from rest_framework import serializers
++from .models import Product
++
++class ProductSerializer(serializers.ModelSerializer):
++
++    class Meta:
++        model = Product
++        fields = "__all__"
+\ No newline at end of file
+diff --git a/products/tests.py b/products/tests.py
+new file mode 100644
+index 0000000..099134b
+--- /dev/null
++++ b/products/tests.py
+@@ -0,0 +1,51 @@
++from contextlib import redirect_stdout
++from io import StringIO
++from unittest.mock import patch
++
++from django.test import TestCase
++from rest_framework.test import APIRequestFactory
++
++from .models import Product
++from .views import ProductListView
++
++
++class ProductListViewTests(TestCase):
++    def test_first_request_uses_database_and_second_uses_redis_cache(self):
++        Product.objects.create(name="Widget", price="12.50")
++        cached_products = [{"id": 1, "name": "Widget", "price": "12.50"}]
++        request_factory = APIRequestFactory()
++        output = StringIO()
++
++        with (
++            patch("products.views.cache.get", side_effect=[None, cached_products]),
++            patch("products.views.cache.set") as cache_set,
++            redirect_stdout(output),
++        ):
++            first_response = ProductListView.as_view()(request_factory.get("/products/"))
++            second_response = ProductListView.as_view()(request_factory.get("/products/"))
++
++        self.assertEqual(first_response.data, cached_products)
++        self.assertEqual(second_response.data, cached_products)
++        cache_set.assert_called_once_with("all_products", cached_products, timeout=300)
++        self.assertEqual(
++            output.getvalue().splitlines(),
++            ["Data from Database", "Data from Redis"],
++        )
++
++    def test_empty_result_is_still_a_cache_hit(self):
++        request_factory = APIRequestFactory()
++        output = StringIO()
++
++        with (
++            patch("products.views.cache.get", side_effect=[None, []]),
++            patch("products.views.cache.set") as cache_set,
++            redirect_stdout(output),
++        ):
++            ProductListView.as_view()(request_factory.get("/products/"))
++            ProductListView.as_view()(request_factory.get("/products/"))
++
++        self.assertEqual(
++            output.getvalue().splitlines(),
++            ["Data from Database", "Data from Redis"],
++        )
++        cache_set.assert_called_once_with("all_products", [], timeout=300)
+diff --git a/products/urls.py b/products/urls.py
+new file mode 100644
+index 0000000..6d10a14
+--- /dev/null
++++ b/products/urls.py
+@@ -0,0 +1,9 @@
++from django.urls import path
++from .views import ProductListView
++
++urlpatterns = [
++    path(
++        'products/',
++        ProductListView.as_view()
++    ),
++]
+\ No newline at end of file
+diff --git a/products/views.py b/products/views.py
+new file mode 100644
+index 0000000..c3ad6e2
+--- /dev/null
++++ b/products/views.py
+@@ -0,0 +1,39 @@
++from django.shortcuts import render
++
++# Create your views here.
++from django.core.cache import cache
++from rest_framework.response import Response
++from rest_framework.views import APIView
++
++from .models import Product
++from .serializer import ProductSerializer
++
++
++class ProductListView(APIView):
++
++    def get(self, request):
++
++        cache_key = "all_products"
++
++        products = cache.get(cache_key)
++
++        if products is not None:
++            print("Data from Redis")
++            # print(products)
++            return Response(products)
++
++        print("Data from Database")
++
++        queryset = Product.objects.all()
++
++        serializer = ProductSerializer(queryset, many=True)
++
++        products = serializer.data
++
++        cache.set(
++            cache_key,
++            products,
++            timeout=10
++        )
++
++        return Response(products)
+\ No newline at end of file
+-- 
+2.34.1
+
